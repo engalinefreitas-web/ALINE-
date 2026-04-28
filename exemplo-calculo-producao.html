@@ -73,7 +73,6 @@
     .icon-orange{ background: #fffaf0; }
     .icon-purple{ background: #faf5ff; }
 
-    /* Explicação */
     .explicacao {
       background: #ebf8ff;
       border-left: 4px solid #3182ce;
@@ -89,7 +88,6 @@
       color: #2b6cb0;
     }
 
-    /* Tabela de dados */
     .dados-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -121,7 +119,6 @@
       color: #2d3748;
     }
 
-    /* Passos do cálculo */
     .passo {
       display: flex;
       align-items: flex-start;
@@ -171,7 +168,6 @@
       margin-top: 3px;
     }
 
-    /* Resultado final */
     .resultado-final {
       background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
       border-radius: 16px;
@@ -226,7 +222,6 @@
       color: #c6f6d5;
     }
 
-    /* Nota */
     .nota {
       background: #fffaf0;
       border: 1px solid #f6ad55;
@@ -241,34 +236,37 @@
       color: #c05621;
     }
 
-    /* Seta / divider visual */
-    .arrow-down {
-      text-align: center;
-      font-size: 1.4rem;
-      color: #a0aec0;
-      margin: -8px 0;
+    .voltar {
+      display: inline-block;
+      margin-bottom: 24px;
+      color: #667eea;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
     }
+
+    .voltar:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
   <div class="container">
+
+    <a href="index.html" class="voltar">&larr; Voltar</a>
 
     <header>
       <h1>Exemplo de Cálculo de Produção</h1>
       <p>Como funciona o modelo de remuneração por produtividade</p>
     </header>
 
-    <!-- Explicação do modelo -->
     <div class="explicacao">
       <strong>Como funciona:</strong> a produção do colaborador deve, primeiramente, cobrir o custo do seu salário
       fixo. O valor que <em>sobrar</em> acima desse custo é repassado integralmente a ele como bonificação.
       Quanto mais ele produz, mais ele ganha.
     </div>
 
-    <!-- Salário base -->
     <div class="card">
       <div class="card-title">
-        <span class="icon icon-blue">💰</span>
+        <span class="icon icon-blue">&#128176;</span>
         Composição do Salário Fixo
       </div>
       <div class="dados-grid">
@@ -287,11 +285,10 @@
       </div>
     </div>
 
-    <!-- Dados da produção -->
     <div class="card">
       <div class="card-title">
-        <span class="icon icon-orange">🏗️</span>
-        Dados do Serviço — Reboco
+        <span class="icon icon-orange">&#127959;</span>
+        Dados do Serviço &mdash; Reboco
       </div>
       <div class="dados-grid">
         <div class="dado-item">
@@ -313,10 +310,9 @@
       </div>
     </div>
 
-    <!-- Passo a passo -->
     <div class="card">
       <div class="card-title">
-        <span class="icon icon-purple">🧮</span>
+        <span class="icon icon-purple">&#129518;</span>
         Passo a Passo do Cálculo
       </div>
 
@@ -324,7 +320,7 @@
         <div class="passo-num">1</div>
         <div class="passo-texto">
           <div class="passo-desc">Calcular a produção total no mês</div>
-          <div class="passo-formula">30 m²/dia × 18 dias = 540 m²</div>
+          <div class="passo-formula">30 m²/dia &times; 18 dias = 540 m²</div>
           <div class="passo-result">Produção mensal: 540 m²</div>
         </div>
       </div>
@@ -333,7 +329,7 @@
         <div class="passo-num">2</div>
         <div class="passo-texto">
           <div class="passo-desc">Calcular o valor bruto gerado pela produção</div>
-          <div class="passo-formula">540 m² × R$ 12,00 = R$ 6.480,00</div>
+          <div class="passo-formula">540 m² &times; R$ 12,00 = R$ 6.480,00</div>
           <div class="passo-result">Valor total produzido: R$ 6.480,00</div>
         </div>
       </div>
@@ -342,15 +338,14 @@
         <div class="passo-num">3</div>
         <div class="passo-texto">
           <div class="passo-desc">Descontar o custo do salário fixo</div>
-          <div class="passo-formula">R$ 6.480,00 − R$ 3.043,19 = R$ 3.436,81</div>
+          <div class="passo-formula">R$ 6.480,00 &minus; R$ 3.043,19 = R$ 3.436,81</div>
           <div class="passo-result">Valor que o colaborador recebe além do fixo: R$ 3.436,81</div>
         </div>
       </div>
     </div>
 
-    <!-- Resultado final -->
     <div class="resultado-final">
-      <h2>Resumo Final — Reboco</h2>
+      <h2>Resumo Final &mdash; Reboco</h2>
       <div class="resultado-grid">
         <div class="resultado-item">
           <div class="resultado-item-label">Valor bruto produzido</div>
@@ -367,11 +362,10 @@
       </div>
     </div>
 
-    <!-- Nota de rodapé -->
     <div class="nota">
       <strong>Observação:</strong> o valor que o colaborador recebe (R$ 3.436,81) é o excedente após a
       cobertura do salário fixo de R$ 3.043,19. Caso a produção mensal não alcance o valor suficiente
-      para cobrir o salário fixo, o colaborador ainda recebe o salário garantido — sem desconto.
+      para cobrir o salário fixo, o colaborador ainda recebe o salário garantido &mdash; sem desconto.
     </div>
 
   </div>
